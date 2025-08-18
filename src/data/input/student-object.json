@@ -1,0 +1,14 @@
+[
+  {
+    "roll": "101",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "marks": 85
+  },
+  {
+    "roll": "102",
+    "name": "Jane Smith",
+    "email": "jane@smith.com",
+    "marks": 92
+  }
+]
